@@ -1,3 +1,13 @@
+## Quick Start
+open cmd than type
+```cmd
+git clone https://github.com/eforiea/highschool-DB.git
+
+cd highschool-DB\SQLite
+
+sqlite3 highschool.db
+```
+
 ![tables](tables.png)
 
 # **۱. راهنمای نام‌گذاری جداول**
