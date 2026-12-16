@@ -1,12 +1,21 @@
 ## Quick Start
-open cmd than type
+Open CMD than type
 ```cmd
 git clone https://github.com/eforiea/highschool-DB.git
+```
 
+Go to SQLite directory
+```cmd
 cd highschool-DB\SQLite
+```
 
+Open .db file with sqlite3
+```cmd
 sqlite3 highschool.db
 ```
+
+##
+SQLite version 3.55.0
 
 ![tables](tables.png)
 
