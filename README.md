@@ -1,5 +1,5 @@
 ## Quick Start
-Open CMD than type
+Open cmd then type these commands:
 ```cmd
 git clone https://github.com/eforiea/highschool-DB.git
 ```
